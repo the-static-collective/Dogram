@@ -1,0 +1,29 @@
+{
+  "schema": "dogram.fivefold.specimen/v0",
+  "candidate_id": "candidate/fivefold-001",
+  "operation_id": "op/fivefold-portable-handoff",
+  "steps": [
+    "LIVE",
+    "MAKE",
+    "REPAIR",
+    "REMEMBER",
+    "BEGIN_AGAIN"
+  ],
+  "repeat": {
+    "domain": "toy-household",
+    "seed": "broken-device"
+  },
+  "transfer": {
+    "domain": "toy-archive",
+    "seed": "lost-record"
+  },
+  "probe_ref": "probe/fivefold-independent-replay",
+  "transverse": {
+    "m": 12,
+    "n": 18,
+    "generators": [
+      2,
+      3
+    ]
+  }
+}
